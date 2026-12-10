@@ -3,7 +3,7 @@
  "package": "jstyleson",
  "version": "1.0.0",
  "title": "مكتبة jstyleson للغة APL",
- "description": "مكتبة jstyleson للغة APL. كلمات عربية للغة APL تلف حزمة jstyleson.",
+ "description": "قراءة JSON الذي يحتوي تعليقات بأسلوب جافاسكربت بأسماء عربية: التحميل والتفريغ.",
  "entry": "jstyleson_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
